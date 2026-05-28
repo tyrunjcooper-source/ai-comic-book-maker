@@ -1,0 +1,15 @@
+{
+  "name": "ai-comic-book-maker",
+  "version": "1.0.0",
+  "description": "AI-powered HD animated comic book maker with Netflix layout",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend & npm run dev --workspace=backend",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+    "start": "npm start --workspace=backend"
+  }
+}
